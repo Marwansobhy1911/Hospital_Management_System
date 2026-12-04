@@ -2,6 +2,8 @@
 
 The [GUI_SP](GUI_SP) directory contains the Graphical User Interface (GUI) implementation of the Hospital Management System. It is a desktop application built using C++/CLI and Windows Forms.
 
+This is a [team coursework fork](https://github.com/YoussefS14/Hospital_Management_System). To follow one booking through the code, open [the Windows Forms event handlers](GUI_SP/mainPage.cpp), then find `makeReservation`, `cancelreservation` and the `SaveData` overloads in [the booking and persistence logic](GUI_SP/mainFun.h).
+
 ## 🏥 Project Overview
 
 The Hospital Management System is designed to facilitate the management of hospitals, patients, and medical reservations. It features a role-based access system catering to both **Administrators** and **Patients**, providing an intuitive interface for handling daily hospital operations.
