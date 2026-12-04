@@ -1,6 +1,6 @@
 # Hospital Management System (GUI)
 
-This directory (`GUI_SP`) contains the Graphical User Interface (GUI) implementation of the Hospital Management System. It is a desktop application built using C++/CLI and Windows Forms.
+The [GUI_SP](GUI_SP) directory contains the Graphical User Interface (GUI) implementation of the Hospital Management System. It is a desktop application built using C++/CLI and Windows Forms.
 
 ## 🏥 Project Overview
 
@@ -9,7 +9,7 @@ The Hospital Management System is designed to facilitate the management of hospi
 ## ✨ Features
 
 ### Patient Features
-*   **User Authentication:** Secure registration and login for patients.
+*   **User Authentication:** Local registration and login for patients.
 *   **Medical Reservations:** Book appointments for regular **Check-ups** or schedule **Surgeries**.
 *   **Cost Calculation:** Automatically calculates the total price based on the hospital's specific fees, surgery costs, and the number of days stayed.
 *   **Laboratory Reservations:** Book laboratory tests (e.g., Complete Blood Count, Lipid Profile, X-rays) at various affiliated laboratories.
@@ -46,3 +46,7 @@ The Hospital Management System is designed to facilitate the management of hospi
 2.  Set `GUI_SP` as the startup project.
 3.  Build and Run the application (Local Windows Debugger).
 4.  Ensure that the `Data` folder and its respective `.txt` files exist in the working directory to allow the application to read and save data correctly.
+
+## Local demo data
+
+The bundled patient file contains one fictional record with no reservations. For a local walkthrough, use the username `DemoPatient` and password `DemoOnly123`. The application saves changes to plain text in its working directory. Use sample records when trying the booking workflow.

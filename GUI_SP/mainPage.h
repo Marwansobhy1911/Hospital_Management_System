@@ -1719,7 +1719,7 @@ private: System::Windows::Forms::Button^ PA_del;
 			  this->IDMember7->Name = L"IDMember7";
 			  this->IDMember7->Size = System::Drawing::Size(222, 36);
 			  this->IDMember7->TabIndex = 13;
-			  this->IDMember7->Text = L"ID:2023170152";
+			  this->IDMember7->Text = L"";
 			  // 
 			  // member7
 			  // 
@@ -1749,7 +1749,7 @@ private: System::Windows::Forms::Button^ PA_del;
 			  this->IDMember6->Name = L"IDMember6";
 			  this->IDMember6->Size = System::Drawing::Size(222, 36);
 			  this->IDMember6->TabIndex = 11;
-			  this->IDMember6->Text = L"ID:2023170186";
+			  this->IDMember6->Text = L"";
 			  // 
 			  // member6
 			  // 
@@ -1779,7 +1779,7 @@ private: System::Windows::Forms::Button^ PA_del;
 			  this->IDMember5->Name = L"IDMember5";
 			  this->IDMember5->Size = System::Drawing::Size(222, 36);
 			  this->IDMember5->TabIndex = 9;
-			  this->IDMember5->Text = L"ID:2023170570";
+			  this->IDMember5->Text = L"";
 			  // 
 			  // member5
 			  // 
@@ -1809,7 +1809,7 @@ private: System::Windows::Forms::Button^ PA_del;
 			  this->IDMember3->Name = L"IDMember3";
 			  this->IDMember3->Size = System::Drawing::Size(222, 36);
 			  this->IDMember3->TabIndex = 7;
-			  this->IDMember3->Text = L"ID:2023170585";
+			  this->IDMember3->Text = L"";
 			  // 
 			  // member3
 			  // 
@@ -1839,7 +1839,7 @@ private: System::Windows::Forms::Button^ PA_del;
 			  this->IDMember4->Name = L"IDMember4";
 			  this->IDMember4->Size = System::Drawing::Size(222, 36);
 			  this->IDMember4->TabIndex = 5;
-			  this->IDMember4->Text = L"ID:2023170184";
+			  this->IDMember4->Text = L"";
 			  // 
 			  // member4
 			  // 
@@ -1869,7 +1869,7 @@ private: System::Windows::Forms::Button^ PA_del;
 			  this->IDMember2->Name = L"IDMember2";
 			  this->IDMember2->Size = System::Drawing::Size(222, 36);
 			  this->IDMember2->TabIndex = 3;
-			  this->IDMember2->Text = L"ID:2023170271";
+			  this->IDMember2->Text = L"";
 			  // 
 			  // member2
 			  // 
@@ -1899,7 +1899,7 @@ private: System::Windows::Forms::Button^ PA_del;
 			  this->IDMember1->Name = L"IDMember1";
 			  this->IDMember1->Size = System::Drawing::Size(222, 36);
 			  this->IDMember1->TabIndex = 1;
-			  this->IDMember1->Text = L"ID:2023170714";
+			  this->IDMember1->Text = L"";
 			  // 
 			  // member1
 			  // 
