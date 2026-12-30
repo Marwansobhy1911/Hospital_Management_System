@@ -1,54 +1,25 @@
-# Hospital Management System (GUI)
+# Hospital Management System
 
-The [GUI_SP](GUI_SP) directory contains the Graphical User Interface (GUI) implementation of the Hospital Management System. It is a desktop application built using C++/CLI and Windows Forms.
+A C++/CLI and Windows Forms desktop app for booking appointments, surgery and laboratory tests. Patients can compare hospitals by rating, available beds or price. Administrators can add and remove hospitals and review patient reservations.
 
-This is a [team coursework fork](https://github.com/YoussefS14/Hospital_Management_System). To follow one booking through the code, open [the Windows Forms event handlers](GUI_SP/mainPage.cpp), then find `makeReservation`, `cancelreservation` and the `SaveData` overloads in [the booking and persistence logic](GUI_SP/mainFun.h).
+This [team coursework project](https://github.com/YoussefS14/Hospital_Management_System) uses local text files to simulate a database. I worked on the administrator interface and role-based access.
 
-## 🏥 Project Overview
+## Run the Windows demo
 
-The Hospital Management System is designed to facilitate the management of hospitals, patients, and medical reservations. It features a role-based access system catering to both **Administrators** and **Patients**, providing an intuitive interface for handling daily hospital operations.
+1. Open [SP_Project.sln](SP_Project.sln) in Visual Studio on Windows. The [project](GUI_SP/GUI_SP.vcxproj) targets .NET Framework 4.7.2 and the v143 toolset. Install C++/CLI support for that toolset if needed.
+2. Set `GUI_SP` as the startup project. Run it with the working directory set to the [GUI_SP](GUI_SP) folder so the relative paths `Data/Hospitalinfo.txt` and `Data/UserInfo.txt` resolve.
+3. Sign in with the fictional patient account `DemoPatient` and password `DemoOnly123`. The bundled record starts with no reservations.
+4. Pick a hospital, make a reservation and check the booking list. Cancel the reservation to see the list change.
 
-## ✨ Features
+**Demo data only.** The application saves changes in plain text. Use fictional records and keep a copy of the original [Data folder](GUI_SP/Data) if you want to reset the walkthrough.
 
-### Patient Features
-*   **User Authentication:** Local registration and login for patients.
-*   **Medical Reservations:** Book appointments for regular **Check-ups** or schedule **Surgeries**.
-*   **Cost Calculation:** Automatically calculates the total price based on the hospital's specific fees, surgery costs, and the number of days stayed.
-*   **Laboratory Reservations:** Book laboratory tests (e.g., Complete Blood Count, Lipid Profile, X-rays) at various affiliated laboratories.
-*   **Manage Bookings:** View active reservations and cancel them if necessary.
+## Follow a booking through the code
 
-### Administrator Features
-*   **Admin Access:** Dedicated login for hospital administrators (using `@Hadmin.com` accounts).
-*   **Hospital Management:** View, add, or delete hospital records from the system.
-*   **Patient Management:** Oversee patient records and their reservation details.
+| Question | Where to look |
+| --- | --- |
+| What happens when a user selects an action? | [Main form](GUI_SP/mainPage.h) and [event handlers](GUI_SP/mainPage.cpp) |
+| Where are bookings made, cancelled and saved? | [mainFun.h](GUI_SP/mainFun.h) contains `makeReservation`, `cancelreservation` and the `SaveData` overloads. |
+| How are hospitals, users and reservations represented? | [Structs.h](GUI_SP/Structs.h) |
+| Where does the administrator manage records? | [Add a hospital](GUI_SP/Addpage.h), [list hospitals](GUI_SP/ListOfHopsital.h) and [list patients](GUI_SP/ListOfPatient.h) |
 
-### System Functionalities
-*   **Sorting & Filtering:** Sort the list of hospitals by Name, Rating, Beds Available, or Bed Price to help patients find the right fit.
-*   **Data Persistence:** Data is securely saved and loaded from local text files (`Data/Hospitalinfo.txt` and `Data/UserInfo.txt`), ensuring no information is lost between sessions.
-
-## 🛠️ Technologies Used
-*   **Language:** C++ / C++/CLI
-*   **Framework:** Windows Forms (.NET Framework)
-*   **Development Environment:** Visual Studio (Project file: `GUI_SP.vcxproj`)
-*   **Data Storage:** File Handling (Text files for database simulation)
-
-## 📂 Key Files & Structure
-
-*   `mainPage.h` / `mainPage.cpp`: The main entry point and primary dashboard for the application.
-*   `mainFun.h`: Contains the core business logic, including sorting algorithms, data loading/saving, login verification, and reservation logic.
-*   `Structs.h`: Defines the core data structures used throughout the system, such as `Hospitals`, `Reservations`, `LABReservations`, and `Users`.
-*   `Addpage.h`: UI Form for adding new hospital records.
-*   `ListOfHopsital.h` / `ListOfPatient.h`: UI Forms for displaying lists of hospitals and patients.
-*   `Data/`: Directory containing the database text files.
-*   `assets/`: Directory containing graphical assets and icons used in the UI.
-
-## 🚀 How to Run
-
-1.  Open the `SP_Project.sln` solution file in Visual Studio.
-2.  Set `GUI_SP` as the startup project.
-3.  Build and Run the application (Local Windows Debugger).
-4.  Ensure that the `Data` folder and its respective `.txt` files exist in the working directory to allow the application to read and save data correctly.
-
-## Local demo data
-
-The bundled patient file contains one fictional record with no reservations. For a local walkthrough, use the username `DemoPatient` and password `DemoOnly123`. The application saves changes to plain text in its working directory. Use sample records when trying the booking workflow.
+The booking flow uses each hospital’s fees, surgery price and length of stay to calculate costs. Patients can also filter hospital listings and review their laboratory reservations.
